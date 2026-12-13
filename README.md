@@ -12,7 +12,7 @@ for the IEEE 33-bus feeder and XGBoost fault models.
 
 ## Run
     pip install -r requirements.txt
-    python simple_fault_project.py
+    python fault_detection.py
 
 Put `IEEE33_Fault_Dataset_Plan_with_ETAP_SC_1.xlsx` (the project plan workbook,
 not included in this repository) in the same folder.
